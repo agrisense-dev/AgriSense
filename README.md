@@ -8,8 +8,13 @@
 
 **Satellite telemetry, soil science, and climate analytics turned into pre-sanction credit intelligence for green lending.**
 
-[![BattleVerse 2026](https://img.shields.io/badge/BattleVerse_2026-Iqra_University-D9B84C?style=for-the-badge&labelColor=1C2A24)](https://github.com/agrisense-dev/AgriSense)
-[![Battle of Intelligence](https://img.shields.io/badge/Track_2-Battle_of_Intelligence-6FC78F?style=for-the-badge&labelColor=1C2A24)](#-battleverse-2026-alignment)
+
+[![Road to DevFest Karachi 2026](https://img.shields.io/badge/Road_to_DevFest-Karachi_2026-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=202124)](https://gdg.community.dev/events/details/google-gdg-kolachi-presents-road-to-devfest-karachi-2026-buildathon-03-students/)
+
+[![Buildathon 03: Students](https://img.shields.io/badge/Buildathon_03-Students-34A853?style=for-the-badge&logo=googledevelopers&logoColor=white&labelColor=202124)](https://gdg.community.dev/events/details/google-gdg-kolachi-presents-road-to-devfest-karachi-2026-buildathon-03-students/)
+
+[![Build Secure Scale](https://img.shields.io/badge/Theme-Build_·_Secure_·_Scale-FBBC04?style=for-the-badge&labelColor=202124)](https://gdgkolachi.com/)
+
 [![AI for Green Finance](https://img.shields.io/badge/AI_for_Green_Finance-Green_FinTech-A8E063?style=for-the-badge&labelColor=1C2A24)](#-battleverse-2026-alignment)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6FC78F?style=for-the-badge&labelColor=1C2A24)](AgriSense-Main/LICENSE)
 

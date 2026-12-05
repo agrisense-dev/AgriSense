@@ -15,7 +15,7 @@
 
 [![Build Secure Scale](https://img.shields.io/badge/Theme-Build_·_Secure_·_Scale-FBBC04?style=for-the-badge&labelColor=202124)](https://gdgkolachi.com/)
 
-[![AI for Green Finance](https://img.shields.io/badge/AI_for_Green_Finance-Green_FinTech-A8E063?style=for-the-badge&labelColor=1C2A24)](#-battleverse-2026-alignment)
+[![AI for Green Finance](https://img.shields.io/badge/AI_for_Green_Finance-Green_FinTech-A8E063?style=for-the-badge&labelColor=1C2A24)](#-gdg-devfest-kolachi-in-pakistan-karachi)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6FC78F?style=for-the-badge&labelColor=1C2A24)](AgriSense-Main/LICENSE)
 
 <br>
@@ -419,19 +419,11 @@ AgriSense directs capital toward genuinely sustainable agriculture — and gives
 
 ---
 
-## 🏆 BattleVerse 2026 Alignment
+## 🏆 GDG DevFest Kolachi in Pakistan, Karachi
 
-<div align="center">
+AgriSense is an **enterprise credit-decisioning engine** for commercial banks and micro-lenders, directly fulfilling two core missions:
 
-**Iqra University · All-Pakistan Hackathon · Green FinTech**
-
-**Track 2 — Battle of Intelligence: AI for Green Finance**
-
-</div>
-
-AgriSense is an **enterprise credit-decisioning engine** for commercial banks and micro-lenders, directly fulfilling two core track missions:
-
-| Track mission | How AgriSense delivers |
+| Mission | How AgriSense delivers |
 |---|---|
 | 🔮 **Climate Finance Predictor** | Forecasts climate-linked financial outcomes — projected farm net revenue (**+24%**) and water conservation (**26%**) — for agricultural loan portfolios |
 | 🟢 **Green Investment Intelligence** | An automated scoring engine that evaluates sustainable investment against the **Pakistan Green Taxonomy** and generates populated **SBP ESRM ESDD** assessments |
